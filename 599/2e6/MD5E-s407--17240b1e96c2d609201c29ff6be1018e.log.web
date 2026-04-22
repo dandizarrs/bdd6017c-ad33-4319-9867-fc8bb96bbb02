@@ -1,0 +1,4 @@
+1776816351s 1 https://dandiarchive.s3.amazonaws.com/zarr/bdd6017c-ad33-4319-9867-fc8bb96bbb02/processing/plane-1/demixed/rois/0?versionId=OsaQaOj1CPnOTJgMEy9q6ruENnICurrN
+1776816351s 1 https://api.dandiarchive.org/api/zarr/bdd6017c-ad33-4319-9867-fc8bb96bbb02/files?prefix=processing%2Fplane-1%2Fdemixed%2Frois%2F0&download=true
+1776816351s 1 https://dandiarchive.s3.amazonaws.com/zarr/bdd6017c-ad33-4319-9867-fc8bb96bbb02/processing/plane-1/image_segmentation/roi_table/id/0?versionId=SdcMuxpS4EA83CL3neCCnacIIEmGhwRF
+1776816351s 1 https://api.dandiarchive.org/api/zarr/bdd6017c-ad33-4319-9867-fc8bb96bbb02/files?prefix=processing%2Fplane-1%2Fimage_segmentation%2Froi_table%2Fid%2F0&download=true

@@ -1,0 +1,6 @@
+1776816353s 1 https://dandiarchive.s3.amazonaws.com/zarr/bdd6017c-ad33-4319-9867-fc8bb96bbb02/processing/plane-2/image_segmentation/roi_table/column/.zarray?versionId=8nCBgTa2gk6tOECTPGq5cQVJnDplhPXF
+1776816353s 1 https://api.dandiarchive.org/api/zarr/bdd6017c-ad33-4319-9867-fc8bb96bbb02/files?prefix=processing%2Fplane-2%2Fimage_segmentation%2Froi_table%2Fcolumn%2F.zarray&download=true
+1776816353s 1 https://dandiarchive.s3.amazonaws.com/zarr/bdd6017c-ad33-4319-9867-fc8bb96bbb02/processing/plane-2/image_segmentation/roi_table/pika_roi_id/.zarray?versionId=ycKznIde1DGAPAH5LR5FP2RTVkeshZLz
+1776816353s 1 https://api.dandiarchive.org/api/zarr/bdd6017c-ad33-4319-9867-fc8bb96bbb02/files?prefix=processing%2Fplane-2%2Fimage_segmentation%2Froi_table%2Fpika_roi_id%2F.zarray&download=true
+1776816353s 1 https://dandiarchive.s3.amazonaws.com/zarr/bdd6017c-ad33-4319-9867-fc8bb96bbb02/processing/plane-2/image_segmentation/roi_table/volume/.zarray?versionId=7KuDKhAHrW7PqJFXA8.EEYIEXzj0_i63
+1776816353s 1 https://api.dandiarchive.org/api/zarr/bdd6017c-ad33-4319-9867-fc8bb96bbb02/files?prefix=processing%2Fplane-2%2Fimage_segmentation%2Froi_table%2Fvolume%2F.zarray&download=true
